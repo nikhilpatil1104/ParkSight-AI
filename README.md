@@ -98,6 +98,6 @@ Bboxes are automatically scaled to match any uploaded image resolution.
 
 ## CSV Exports
 
-- **Space report** — per-space status, confidence, zone for one frame
-- **Violation log** — space ID, zone, timestamp, persistent flag
-- **Batch summary** — occupancy % and violation count per frame
+- **Space report** - per-space status, confidence, zone for one frame
+- **Violation log** - space ID, zone, timestamp, persistent flag
+- **Batch summary** - occupancy % and violation count per frame
