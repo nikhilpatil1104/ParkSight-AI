@@ -1,4 +1,4 @@
-# ParkSight AI — Parking Lot Occupancy & Violation Detection
+# ParkSight AI - Parking Lot Occupancy & Violation Detection
 
 > Computer Vision + AI | UMBC Data Science Project
 
