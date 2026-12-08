@@ -48,6 +48,7 @@ def load_model_path():
             st.warning(f"Could not download model: {e}. Using heuristic detector.")
             return None
     return str(local)
+load_model_path.clear()
 
 auto_model_path = load_model_path()
 
