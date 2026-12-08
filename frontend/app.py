@@ -33,7 +33,7 @@ MODEL_URL  = "https://github.com/nikhilpatil11104/ParkSight-AI/releases/download
                     # e.g. "https://github.com/nikhilpatil11104/ParkSight-AI/releases/download/v1.0/best.pt"
 MODEL_PATH = os.path.join(os.path.dirname(__file__), "..", "backend", "models", "best.pt")
 
-@st.cache_resource(show_spinner=False)
+@st.cache_resource(show_spinner=False, ttl=0)
 def load_model_path():
     """Download best.pt once and return its local path, or None if not configured."""
     if MODEL_URL is None:
